@@ -1,0 +1,27 @@
+[package]
+name = "blazefuzz"
+version = "2.0.0"
+edition = "2021"
+
+[[bin]]
+name = "blazefuzz"
+path = "src/main.rs"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+reqwest = { version = "0.12", features = ["json", "cookies", "gzip", "brotli", "deflate"] }
+clap = { version = "4", features = ["derive"] }
+colored = "2"
+indicatif = "0.17"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+csv = "1.3"
+url = "2"
+regex = "1"
+rayon = "1"
+signal-hook = "0.3"
+signal-hook-tokio = { version = "0.3", features = ["futures-v0_3"] }
+itertools = "0.13"
+md-5 = "0.10"
+digest = "0.10"
+
